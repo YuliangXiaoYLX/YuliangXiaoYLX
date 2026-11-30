@@ -10,11 +10,11 @@
   <br />
   <br />
 
-  <a href="https://github-stats-extended.vercel.app/api?username=YuliangXiaoYLX&theme=transparent">
+  <a href="https://github-stats-extended.vercel.app/api?username=YuliangXiaoYLX&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent">
     <img
       height="200"
       align="center"
-      src="https://github-stats-extended.vercel.app/api?username=YuliangXiaoYLX&theme=transparent"
+      src="https://github-stats-extended.vercel.app/api?username=YuliangXiaoYLX&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=transparent"
     />
   </a>
   <a href="https://github-stats-extended.vercel.app/api/top-langs?username=YuliangXiaoYLX&theme=transparent&layout=compact&langs_count=8&card_width=320">
